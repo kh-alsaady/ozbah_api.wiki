@@ -54,6 +54,7 @@ Status Code - 400 (Bad Request)
 ```shell
 {
   "success": false,
-  "message": "Missing Parameters param1, param2, ...etc"
+  "message": "Missing parameters param1, param2, ...etc",
+  "data": {}
 }
 ```
