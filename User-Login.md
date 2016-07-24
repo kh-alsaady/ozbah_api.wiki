@@ -49,4 +49,11 @@ Status Code - 400
 }
 ```
 
-[More Errors](https://github.com/clickapps/obdactual/wiki/Errors)
+Status Code - 400 (Bad Request)
+
+```shell
+{
+  "success": false,
+  "message": "Missing Parameters param1, param2, ...etc"
+}
+```
