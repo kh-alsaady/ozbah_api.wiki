@@ -26,4 +26,4 @@ Status code - 200
 }
 ```
 ###Error Response
-
+[Other errors](https://github.com/kh-alsaady/ozbah_api/wiki/Errors)
