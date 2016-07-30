@@ -4,7 +4,10 @@ DELETE http://52.32.142.241/api/v1/sessions
 ```
   Logout User
 
-
+### Headers
+| Name          | Description                     | Required/Optional  |
+| ------------- | ------------------------------  | ------------------ |
+| access_token  | user's access token             |  Required          |
 
 ### Example Request
 ```shell
