@@ -28,5 +28,13 @@ Status code - 200
   "data": {}
 }
 ```
-###Error Response
-[Other errors](https://github.com/kh-alsaady/ozbah_api/wiki/Errors)
+
+Status Code - 401 (Unauthorized)
+
+```shell
+{
+  "success": false,
+  "message": "Token expired please login first.",
+  "data": {}
+}
+```
