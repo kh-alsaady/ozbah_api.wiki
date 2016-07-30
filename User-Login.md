@@ -40,16 +40,17 @@ Status Code - 200
 
 Status Code - 400 (Bad Request)
 
-```shell
-{
-  "success": false,
-  "message": "Missing Parameter parameter name"
-}
-```
 ```
 {
   "success": false,
   "message": "username/email and password are incorrect",
   "data": {}
+}
+```
+
+```shell
+{
+  "success": false,
+  "message": "Missing Parameter parameter name"
 }
 ```
