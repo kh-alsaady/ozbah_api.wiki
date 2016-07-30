@@ -1,0 +1,29 @@
+### EndPoint
+```
+DELETE http://52.32.142.241/api/v1/sessions
+```
+  Logout User
+
+
+
+### Example Request
+```shell
+curl -X DELETE \
+  -H 'Content-Type: application/json' \
+  -H 'Accept: application/json' \
+  http://52.32.142.241/api/v1/sessions
+```
+
+### Success Response
+
+Status code - 200
+
+```shell
+{
+  "success": true,
+  "message": "You logged out successfully",
+  "data": {}
+}
+```
+###Error Response
+
