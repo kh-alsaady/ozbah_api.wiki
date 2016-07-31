@@ -70,4 +70,4 @@ Status Code - 400
 }
 ```
 
-(Other errors)[https://github.com/kh-alsaady/ozbah_api/wiki/Errors]
+[Other errors](https://github.com/kh-alsaady/ozbah_api/wiki/Errors)
