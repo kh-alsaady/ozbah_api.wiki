@@ -2,12 +2,13 @@
 ```
 GET http://52.32.142.241/api/v1/archive/search
 ```
-Tasks's Search
+Search tasks in specified date
 
 ### Headers
 | Name          | Description                     | Required/Optional  |
 | ------------- | ------------------------------  | ------------------ |
 | access_token  | user's access token             |  Required          |
+
 
 ### Parameters
 | Name          | Description                     | Required/Optional  |
@@ -61,6 +62,7 @@ Status code - 200
 
 Status Code - 400
 
+```shell
 {
   "success": false,
   "message": "invalid date",
@@ -68,4 +70,4 @@ Status Code - 400
 }
 ```
 
-[Other errors](https://github.com/kh-alsaady/ozbah_api/wiki/Errors)
+(Other errors)[https://github.com/kh-alsaady/ozbah_api/wiki/Errors]
