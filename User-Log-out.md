@@ -1,8 +1,8 @@
 ### EndPoint
 ```
-GET http://52.32.142.241/api/v1/profile
+DELETE http://52.32.142.241/api/v1/sessions
 ```
-Get User's Profile
+User's Logout
 
 ### Headers
 | Name          | Description                     | Required/Optional  |
@@ -11,10 +11,10 @@ Get User's Profile
 
 ### Example Request
 ```shell
-curl -X GET \
+curl -X DELETE \
   -H 'Content-Type: application/json' \
   -H 'Accept: application/json' \
-  http://52.32.142.241/api/v1/profile
+  http://52.32.142.241/api/v1/sessions
 ```
 
 ### Success Response
