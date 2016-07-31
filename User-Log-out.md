@@ -24,13 +24,8 @@ Status code - 200
 ```shell
 {
   "success": true,
-  "message": "Data found.",
-  "data": {
-    "id": 1,
-    "full_name": "Khalid Nasser ALsaadi",
-    "email": "k.alsaady@clickapps.co",
-    "profile_image": ""
-  }
+  "message": "You logged out successfully",
+  "data": {}
 }
 ```
 
