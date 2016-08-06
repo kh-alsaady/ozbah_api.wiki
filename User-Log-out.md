@@ -7,7 +7,7 @@ User's Logout
 ### Headers
 | Name          | Description                     | Required/Optional  |
 | ------------- | ------------------------------  | ------------------ |
-| access_token  | user's access token             |  Required          |
+| Authorization | user's access token             |  Required          |
 
 ### Example Request
 ```shell
