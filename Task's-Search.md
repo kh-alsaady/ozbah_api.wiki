@@ -13,7 +13,7 @@ Search tasks in specified date
 ### Parameters
 | Name          | Description                     | Required/Optional  |
 | ------------- | ------------------------------  | ------------------ |
-| date          | date to get all tasks in        |  Required          |
+| date          | string format as dd/mm/yyy      |  Required          |
 
 
 ### Example Request
